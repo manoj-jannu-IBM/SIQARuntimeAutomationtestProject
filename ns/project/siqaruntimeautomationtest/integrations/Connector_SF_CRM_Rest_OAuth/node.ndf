@@ -45,9 +45,8 @@
   <value name="retry_max">0</value>
   <value name="retry_interval">0</value>
   <record name="node_hints" javaclass="com.wm.util.Values">
-    <value name="createdBy">manoj.jannu@ibm.com</value>
-    <value name="createdDate">1798810982484</value>
-    <value name="lastModifiedDate">1798810982484</value>
+    <value name="lastModifiedBy">manoj.jannu@ibm.com</value>
+    <value name="lastModifiedDate">1798811002514</value>
     <value name="displayName">Connector_SF_CRM_Rest_OAuth</value>
     <value name="description"></value>
     <array name="appList" type="record" depth="1">
@@ -113,6 +112,7 @@
         <number name="nodeIndex" type="Long">0</number>
         <number name="lineNumberForDebug" type="Long">1</number>
         <null name="outputMapSet"/>
+        <Boolean name="xmlMapsetSupported">true</Boolean>
       </record>
     </record>
   </record>
