@@ -7,6 +7,94 @@ packages:
   gitUrl: https://github.com/manoj-jannu-IBM
   gitUsername: manoj-jannu-IBM
   gitBranch: v1124
+- name: WmSalesforceProvider
+  wpmServer: https://packages.webmethods.io
+  wpmRegistry: supported
+services:
+- serviceName: project.siqaruntimeautomationtest.WmSalesforceProvider.com_softwareag_cloudstreams_salesforce_v53.connections:SIQASFSoapOAuthAccount
+  packages:
+  - name: SIQARuntimeAutomationtestProject
+    version: "1.0"
+  - name: WmSalesforceProvider
+    version: 10.7.0.0.71
 configurationVariables:
+  ? cloudstreamsconnection.project..siqaruntimeautomationtest..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:SIQASFSoapOAuthAccount.cn.sockBuffSize
+  : "8192"
   jdbcfunc.SAPTxStore.failFastMode: false
+  ? cloudstreamsconnection.project..siqaruntimeautomationtest..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:SIQASFSoapOAuthAccount.blockTimeout
+  : "1000"
+  ? cloudstreamsconnection.project..siqaruntimeautomationtest..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:SIQASFSoapOAuthAccount.oauth_v20.authorizationServerUrl
+  : https://login.salesforce.com/services/oauth2/authorize
+  ? cloudstreamsconnection.project..siqaruntimeautomationtest..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:SIQASFSoapOAuthAccount.cn.keepAliveInterval
+  : "300000"
+  ? cloudstreamsconnection.project..siqaruntimeautomationtest..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:SIQASFSoapOAuthAccount.cn.socketLinger
+  : "-1"
+  ? cloudstreamsconnection.project..siqaruntimeautomationtest..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:SIQASFSoapOAuthAccount.cn.retryIfRequestSentOk
+  : "true"
+  ? cloudstreamsconnection.project..siqaruntimeautomationtest..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:SIQASFSoapOAuthAccount.startupBackoffSecs
+  : "10"
+  ? cloudstreamsconnection.project..siqaruntimeautomationtest..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:SIQASFSoapOAuthAccount.oauth_v20.refreshToken
+  : "{AES}EQHy/XAuhQ5jza5ZKR2OX2aRG9b0kW9rPMXAkNSljzgsQVHUP6oWl21IzdJmxjTyG5/wpUEaX25O0N2KvUR4xBJAH+kkGCihHXguHLPhOkVRbsXyBebXXytmv/3IY8IJ"
+  ? cloudstreamsconnection.project..siqaruntimeautomationtest..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:SIQASFSoapOAuthAccount.minimumPoolSize
+  : "1"
+  ? cloudstreamsconnection.project..siqaruntimeautomationtest..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:SIQASFSoapOAuthAccount.oauth.consumerSecret
+  : "{AES}AicILy8RyQFZ+0UWhsR8Et2hvNk13xGJI6AFcnbCu2j287dmuXi8hSkBMsBkYj3Si2a/NtjE1J31e6P02a6nQWmK1wuN3U1rA1B0VhuZoUw="
+  ? cloudstreamsconnection.project..siqaruntimeautomationtest..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:SIQASFSoapOAuthAccount.cn.reuseAddr
+  : "false"
+  ? cloudstreamsconnection.project..siqaruntimeautomationtest..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:SIQASFSoapOAuthAccount.connectionEnabled
+  : "true"
+  ? cloudstreamsconnection.project..siqaruntimeautomationtest..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:SIQASFSoapOAuthAccount.oauth_v20.accessTokenRefreshURLRequest
+  : Body Query String
+  ? cloudstreamsconnection.project..siqaruntimeautomationtest..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:SIQASFSoapOAuthAccount.expireTimeout
+  : "1000"
+  ? cloudstreamsconnection.project..siqaruntimeautomationtest..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:SIQASFSoapOAuthAccount.oauth.accessToken
+  : "{AES}dHW1JP6pNt3N5J6D4loNv0FAgIbNZikz91Oey6JuQfLg9nNJIUyPx5Jz/s/0X6Jky9eul8R9syVcQjEVEtwi5vdF4/7KOeLwFsLWcSpg9g13V6O1oaPTpoScEnJ8zluAky4zIB89Go9LgUhYbnbch2mK1wuN3U1rA1B0VhuZoUw="
+  ? cloudstreamsconnection.project..siqaruntimeautomationtest..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:SIQASFSoapOAuthAccount.poolable
+  : "true"
+  ? cloudstreamsconnection.project..siqaruntimeautomationtest..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:SIQASFSoapOAuthAccount.oauth_v20.authenticationServerUrl
+  : https://login.salesforce.com/services/oauth2/token
   jdbcfunc.SAPTxStore.connPoolAlias: SAP TxStore Pool
+  ? cloudstreamsconnection.project..siqaruntimeautomationtest..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:SIQASFSoapOAuthAccount.cn.connectTimeout
+  : "180000"
+  ? cloudstreamsconnection.project..siqaruntimeautomationtest..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:SIQASFSoapOAuthAccount.cn.validateAfterInactivity
+  : "1000"
+  ? cloudstreamsconnection.project..siqaruntimeautomationtest..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:SIQASFSoapOAuthAccount.oauth.consumerId
+  : 3MVG97L7PWbPq6Uyep76O9fpPy2_uHcvG1f.M13oVezKgr7BCIES_ekum5zVVOtSUzassuRByKdQPlSLgiA5_
+  ? cloudstreamsconnection.project..siqaruntimeautomationtest..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:SIQASFSoapOAuthAccount.maximumPoolSize
+  : "10"
+  ? cloudstreamsconnection.project..siqaruntimeautomationtest..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:SIQASFSoapOAuthAccount.cn.providerUrl
+  : https://orgfarm-f511aefe02-dev-ed.develop.my.salesforce.com/services/Soap/u/53.0
+  ? cloudstreamsconnection.project..siqaruntimeautomationtest..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:SIQASFSoapOAuthAccount.oauth_v20.authorizationHeaderInTokenRefresh
+  : "false"
+  ? cloudstreamsconnection.project..siqaruntimeautomationtest..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:SIQASFSoapOAuthAccount.startupRetryCount
+  : "0"
+  ? cloudstreamsconnection.project..siqaruntimeautomationtest..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:SIQASFSoapOAuthAccount.poolIncrementSize
+  : "1"
+  ? cloudstreamsconnection.project..siqaruntimeautomationtest..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:SIQASFSoapOAuthAccount.cn.hostnameVerifier
+  : org.apache.http.conn.ssl.DefaultHostnameVerifier
+  ? cloudstreamsconnection.project..siqaruntimeautomationtest..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:SIQASFSoapOAuthAccount.oauth_v20.refreshAccessToken
+  : "true"
+  ? cloudstreamsconnection.project..siqaruntimeautomationtest..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:SIQASFSoapOAuthAccount.oauth_v20.scope
+  : offline_access api refresh_token
+  ? cloudstreamsconnection.project..siqaruntimeautomationtest..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:SIQASFSoapOAuthAccount.cn.enableCompression
+  : "false"
+  ? cloudstreamsconnection.project..siqaruntimeautomationtest..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:SIQASFSoapOAuthAccount.cn.retryCount
+  : "3"
+  ? cloudstreamsconnection.project..siqaruntimeautomationtest..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:SIQASFSoapOAuthAccount.cn.enableSNI
+  : "true"
+  ? cloudstreamsconnection.project..siqaruntimeautomationtest..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:SIQASFSoapOAuthAccount.cn.tcpNoDelay
+  : "false"
+  ? cloudstreamsconnection.project..siqaruntimeautomationtest..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:SIQASFSoapOAuthAccount.cx.grant_type
+  : refresh_token
+  ? cloudstreamsconnection.project..siqaruntimeautomationtest..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:SIQASFSoapOAuthAccount.timeoutType
+  : auto
+  ? cloudstreamsconnection.project..siqaruntimeautomationtest..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:SIQASFSoapOAuthAccount.cn.readTimeout
+  : "180000"
+  ? cloudstreamsconnection.project..siqaruntimeautomationtest..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:SIQASFSoapOAuthAccount.cn.idleTimeout
+  : "-1"
+  ? cloudstreamsconnection.project..siqaruntimeautomationtest..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:SIQASFSoapOAuthAccount.oauth_v20.accessTokenRefreshURL
+  : https://login.salesforce.com/services/oauth2/token
+  ? cloudstreamsconnection.project..siqaruntimeautomationtest..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:SIQASFSoapOAuthAccount.cn.socketStaleCheck
+  : "true"
+  ? cloudstreamsconnection.project..siqaruntimeautomationtest..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:SIQASFSoapOAuthAccount.oauth_v20.authorizationHeaderPrefix
+  : Bearer
