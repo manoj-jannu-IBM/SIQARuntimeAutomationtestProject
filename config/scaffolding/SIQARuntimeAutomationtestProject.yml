@@ -20,6 +20,12 @@ packages:
   wpmServer: https://packages.webmethods.io
   wpmRegistry: licensed
 - name: SIQACloudStreamsTests
+  version: "1.0"
+  gitServerName: SIQAGitHubTestShared
+  gitUrl: https://github.com/manoj-jannu-IBM
+  gitUsername: manoj-jannu-IBM
+  gitBranch: main
+- name: DADA_GlobalVariable1
   gitServerName: SIQAGitHubTestShared
   gitUrl: https://github.com/manoj-jannu-IBM
   gitUsername: manoj-jannu-IBM
@@ -28,6 +34,8 @@ services:
 - serviceName: project.siqaruntimeautomationtest.WmJDBCAdapter.com_wm_adapter_wmjdbc_JDBCAdapter.connections:SIQADBOracleDBAccount
   packages:
   - name: SIQARuntimeAutomationtestProject
+    version: "1.0"
+  - name: DADA_GlobalVariable1
     version: "1.0"
   - name: WmSalesforceProvider
     version: 10.7.0.0.71
@@ -43,6 +51,8 @@ services:
   packages:
   - name: SIQARuntimeAutomationtestProject
     version: "1.0"
+  - name: DADA_GlobalVariable1
+    version: "1.0"
   - name: WmSalesforceProvider
     version: 10.7.0.0.71
   - name: WmJDBCAdapter
@@ -56,6 +66,8 @@ services:
 - serviceName: project.siqaruntimeautomationtest.WmSalesforceProvider.com_softwareag_cloudstreams_salesforce_v53.connections:SIQASFSoapOAuthAccount
   packages:
   - name: SIQARuntimeAutomationtestProject
+    version: "1.0"
+  - name: DADA_GlobalVariable1
     version: "1.0"
   - name: WmSalesforceProvider
     version: 10.7.0.0.71
@@ -71,6 +83,8 @@ services:
   packages:
   - name: SIQARuntimeAutomationtestProject
     version: "1.0"
+  - name: DADA_GlobalVariable1
+    version: "1.0"
   - name: WmSalesforceProvider
     version: 10.7.0.0.71
   - name: WmJDBCAdapter
@@ -84,6 +98,8 @@ services:
 - serviceName: project.siqaruntimeautomationtest.integrations:Connector_SF_CRM_Rest_OAuth
   packages:
   - name: SIQARuntimeAutomationtestProject
+    version: "1.0"
+  - name: DADA_GlobalVariable1
     version: "1.0"
   - name: WmSalesforceProvider
     version: 10.7.0.0.71
@@ -99,6 +115,8 @@ services:
   packages:
   - name: SIQARuntimeAutomationtestProject
     version: "1.0"
+  - name: DADA_GlobalVariable1
+    version: "1.0"
   - name: WmSalesforceProvider
     version: 10.7.0.0.71
   - name: WmJDBCAdapter
@@ -112,6 +130,8 @@ services:
 - serviceName: project.siqaruntimeautomationtest.integrations:Connector_SF_CRM_Soap_OAuth
   packages:
   - name: SIQARuntimeAutomationtestProject
+    version: "1.0"
+  - name: DADA_GlobalVariable1
     version: "1.0"
   - name: WmSalesforceProvider
     version: 10.7.0.0.71
@@ -127,6 +147,8 @@ services:
   packages:
   - name: SIQARuntimeAutomationtestProject
     version: "1.0"
+  - name: DADA_GlobalVariable1
+    version: "1.0"
   - name: WmSalesforceProvider
     version: 10.7.0.0.71
   - name: WmJDBCAdapter
@@ -140,6 +162,8 @@ services:
 - serviceName: project.siqaruntimeautomationtest.integrations:DatabaseOracleDBTest
   packages:
   - name: SIQARuntimeAutomationtestProject
+    version: "1.0"
+  - name: DADA_GlobalVariable1
     version: "1.0"
   - name: WmSalesforceProvider
     version: 10.7.0.0.71
