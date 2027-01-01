@@ -16,8 +16,14 @@ packages:
   wpmServer: https://packages.webmethods.io
   wpmRegistry: supported
 - name: WmJDBCAdapter
+  version: 10.3.0.0.34
   wpmServer: https://packages.webmethods.io
   wpmRegistry: licensed
+- name: SIQACloudStreamsTests
+  gitServerName: SIQAGitHubTestShared
+  gitUrl: https://github.com/manoj-jannu-IBM
+  gitUsername: manoj-jannu-IBM
+  gitBranch: main
 services:
 - serviceName: project.siqaruntimeautomationtest.WmJDBCAdapter.com_wm_adapter_wmjdbc_JDBCAdapter.connections:SIQADBOracleDBAccount
   packages:
@@ -31,6 +37,22 @@ services:
     wpmRegistry: licensed
   - name: WmSalesforceRESTProvider
     version: 10.7.0.0.198
+  - name: SIQACloudStreamsTests
+    version: "1.0"
+- serviceName: project.siqaruntimeautomationtest.WmJDBCAdapter.com_wm_adapter_wmjdbc_JDBCAdapter.operations.actions:SIQADBOracleDBoperation
+  packages:
+  - name: SIQARuntimeAutomationtestProject
+    version: "1.0"
+  - name: WmSalesforceProvider
+    version: 10.7.0.0.71
+  - name: WmJDBCAdapter
+    version: 10.3.0.0.34
+    wpmServer: https://packages.webmethods.io
+    wpmRegistry: licensed
+  - name: WmSalesforceRESTProvider
+    version: 10.7.0.0.198
+  - name: SIQACloudStreamsTests
+    version: "1.0"
 - serviceName: project.siqaruntimeautomationtest.WmSalesforceProvider.com_softwareag_cloudstreams_salesforce_v53.connections:SIQASFSoapOAuthAccount
   packages:
   - name: SIQARuntimeAutomationtestProject
@@ -43,6 +65,8 @@ services:
     wpmRegistry: licensed
   - name: WmSalesforceRESTProvider
     version: 10.7.0.0.198
+  - name: SIQACloudStreamsTests
+    version: "1.0"
 - serviceName: project.siqaruntimeautomationtest.WmSalesforceRESTProvider.com_softwareag_cloudstreams_salesforce_rest_v60.connections:SIQASFOAuthRestAccount
   packages:
   - name: SIQARuntimeAutomationtestProject
@@ -55,6 +79,8 @@ services:
     wpmRegistry: licensed
   - name: WmSalesforceRESTProvider
     version: 10.7.0.0.198
+  - name: SIQACloudStreamsTests
+    version: "1.0"
 - serviceName: project.siqaruntimeautomationtest.integrations:Connector_SF_CRM_Rest_OAuth
   packages:
   - name: SIQARuntimeAutomationtestProject
@@ -67,6 +93,8 @@ services:
     wpmRegistry: licensed
   - name: WmSalesforceRESTProvider
     version: 10.7.0.0.198
+  - name: SIQACloudStreamsTests
+    version: "1.0"
 - serviceName: project.siqaruntimeautomationtest.WmSalesforceRESTProvider.com_softwareag_cloudstreams_salesforce_rest_v60.operations.actions:SIQASFOAuthRestAction
   packages:
   - name: SIQARuntimeAutomationtestProject
@@ -79,6 +107,8 @@ services:
     wpmRegistry: licensed
   - name: WmSalesforceRESTProvider
     version: 10.7.0.0.198
+  - name: SIQACloudStreamsTests
+    version: "1.0"
 - serviceName: project.siqaruntimeautomationtest.integrations:Connector_SF_CRM_Soap_OAuth
   packages:
   - name: SIQARuntimeAutomationtestProject
@@ -91,6 +121,8 @@ services:
     wpmRegistry: licensed
   - name: WmSalesforceRESTProvider
     version: 10.7.0.0.198
+  - name: SIQACloudStreamsTests
+    version: "1.0"
 - serviceName: project.siqaruntimeautomationtest.WmSalesforceProvider.com_softwareag_cloudstreams_salesforce_v53.operations.actions:SIQASFSoapOAuthAction
   packages:
   - name: SIQARuntimeAutomationtestProject
@@ -103,6 +135,22 @@ services:
     wpmRegistry: licensed
   - name: WmSalesforceRESTProvider
     version: 10.7.0.0.198
+  - name: SIQACloudStreamsTests
+    version: "1.0"
+- serviceName: project.siqaruntimeautomationtest.integrations:DatabaseOracleDBTest
+  packages:
+  - name: SIQARuntimeAutomationtestProject
+    version: "1.0"
+  - name: WmSalesforceProvider
+    version: 10.7.0.0.71
+  - name: WmJDBCAdapter
+    version: 10.3.0.0.34
+    wpmServer: https://packages.webmethods.io
+    wpmRegistry: licensed
+  - name: WmSalesforceRESTProvider
+    version: 10.7.0.0.198
+  - name: SIQACloudStreamsTests
+    version: "1.0"
 configurationVariables:
   ? cloudstreamsconnection.project..siqaruntimeautomationtest..WmSalesforceRESTProvider..com_softwareag_cloudstreams_salesforce_rest_v60..connections:SIQASFOAuthRestAccount.oauth_v20.authorizationHeaderInTokenRefresh
   : "false"
@@ -178,7 +226,7 @@ configurationVariables:
   ? cloudstreamsconnection.project..siqaruntimeautomationtest..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:SIQASFSoapOAuthAccount.cn.enableCompression
   : "false"
   ? artConnection.SIQARuntimeAutomationtestProject.project.siqaruntimeautomationtest.WmJDBCAdapter.com_wm_adapter_wmjdbc_JDBCAdapter.connections.SIQADBOracleDBAccount.connectionEnabled
-  : "false"
+  : "true"
   ? cloudstreamsconnection.project..siqaruntimeautomationtest..WmSalesforceRESTProvider..com_softwareag_cloudstreams_salesforce_rest_v60..connections:SIQASFOAuthRestAccount.oauth_v20.authorizationServerUrl
   : https://login.salesforce.com/services/oauth2/authorize
   ? cloudstreamsconnection.project..siqaruntimeautomationtest..WmSalesforceProvider..com_softwareag_cloudstreams_salesforce_v53..connections:SIQASFSoapOAuthAccount.timeoutType
